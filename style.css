@@ -1,0 +1,16 @@
+:root{--bg:#160807;--card:#2a0f0b;--ink:#f3ece6;--muted:#c9b8ad;--gold:#ffd25e;--red:#ff5a3c;--blue:#0095f6}
+*{box-sizing:border-box}body{margin:0;background:radial-gradient(circle at 50% 20%,#6e2216,var(--bg) 70%);color:var(--ink);
+font:17px/1.6 "Segoe UI",system-ui,-apple-system,sans-serif;min-height:100vh}
+main{max-width:720px;margin:0 auto;padding:48px 22px 64px}
+h1{font:900 clamp(40px,8vw,64px)/1.05 "Segoe UI Black","Segoe UI",system-ui,sans-serif;color:var(--gold);margin:0 0 8px;letter-spacing:.5px}
+h2{color:var(--gold);margin:36px 0 8px;font-size:22px}
+.kicker{text-transform:uppercase;letter-spacing:2px;font-weight:700;font-size:13px;color:var(--muted)}
+.lead{font-size:20px;color:var(--ink)}
+.card{background:var(--card);border:1px solid #5a2219;border-radius:16px;padding:20px 22px;margin:22px 0}
+.ab{display:flex;gap:10px;align-items:center;margin:6px 0}
+.pill{display:inline-block;border-radius:999px;padding:2px 12px;font-weight:800;color:#fff}
+.a{background:#f08a24}.b{background:#8e44ad}
+a{color:var(--gold)}a.btn{display:inline-block;background:var(--blue);color:#fff;text-decoration:none;font-weight:800;
+border-radius:999px;padding:10px 22px;margin-top:8px}
+footer{margin-top:48px;color:var(--muted);font-size:13px;border-top:1px solid #5a2219;padding-top:16px}
+footer a{color:var(--muted)}
