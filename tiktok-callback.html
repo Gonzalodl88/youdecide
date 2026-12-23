@@ -1,0 +1,15 @@
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Connecting… · You Decide</title><link rel="stylesheet" href="style.css"></head>
+<body><main>
+<div class="kicker"><a href="./">You Decide</a></div>
+<h1>Connecting…</h1>
+<p id="msg">Sending you back to the You Decide publishing tool on this computer.</p>
+<script>
+// Hands the sign-in result to the local publishing tool (http://localhost:8765) that started it.
+var q = location.search;
+if (q) { location.replace("http://localhost:8765/" + q); }
+else { document.getElementById("msg").textContent = "Nothing to do here."; }
+</script>
+<footer><a href="./">Home</a> · <a href="privacy.html">Privacy policy</a> · <a href="terms.html">Terms of service</a></footer>
+</main></body></html>
